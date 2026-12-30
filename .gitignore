@@ -1,6 +1,0 @@
-*.bin
-*.elf
-*.map
-build/
-Thumbs.db
-desktop.ini
